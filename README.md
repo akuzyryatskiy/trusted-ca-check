@@ -9,5 +9,5 @@ Tiny Flask app for the apps-api e2e smoke `test_trusted_ca_smoke.py`.
 
 Deployed as a `python` / `flask` app with `russian_trusted_ca=true`, the image
 bakes the Mincifry certs into the system store and points `REQUESTS_CA_BUNDLE`
-at it, so a request to a Russian-Trusted-CA-signed host (zakupki.gov.ru)
+at it, so a request to a Russian-Trusted-CA-signed host (roskazna.gov.ru)
 succeeds only when the certs are present.

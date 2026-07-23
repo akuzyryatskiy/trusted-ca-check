@@ -5,8 +5,8 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-# Signed by the Russian Trusted Sub CA — verifies only with the Mincifry certs
-DEFAULT_TARGET = "https://zakupki.gov.ru"
+# Signed by the Russian Trusted Sub CA, reachable from RU datacenters
+DEFAULT_TARGET = "https://roskazna.gov.ru"
 
 
 @app.get("/")
