@@ -5,7 +5,8 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-# Signed by the Russian Trusted Sub CA, reachable from RU datacenters
+# Default target signed by the Russian Trusted Sub CA (Минцифры).
+# Pass ?url= to test another CA, e.g. https://ct.tlscc.ru for TCI ECDSA.
 DEFAULT_TARGET = "https://roskazna.gov.ru"
 
 
